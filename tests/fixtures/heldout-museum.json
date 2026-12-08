@@ -1,0 +1,44 @@
+{
+ "id": "heldout-museum",
+ "duration": 26.161,
+ "sentences": [
+  "Welcome to gallery three, where the ship models are kept.",
+  "The large model in the center took two builders almost four years to finish.",
+  "Look closely at the sails, which are made from real linen.",
+  "On your left, you will see a sailor's sea chest from around eighteen forty.",
+  "Its lid is painted with a map of the harbor, drawn from memory.",
+  "When you are ready, walk through the arch on your right to reach gallery four.",
+  "Please do not touch the models, because the wood is very old.",
+  "Enjoy the rest of your visit."
+ ],
+ "gaps": [
+  {
+   "start": 3.186,
+   "end": 3.441
+  },
+  {
+   "start": 7.022,
+   "end": 7.398
+  },
+  {
+   "start": 10.2,
+   "end": 10.445
+  },
+  {
+   "start": 13.581,
+   "end": 14.016
+  },
+  {
+   "start": 17.037,
+   "end": 17.406
+  },
+  {
+   "start": 20.535,
+   "end": 20.839
+  },
+  {
+   "start": 23.79,
+   "end": 24.164
+  }
+ ]
+}

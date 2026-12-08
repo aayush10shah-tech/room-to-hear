@@ -1,0 +1,33 @@
+{
+  "name": "room-to-hear",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Room to Hear: play any recording back with pauses between sentences, or one sentence at a time. Runs on your device.",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "models": "node scripts/fetch-models.mjs",
+    "predev": "node scripts/copy-ort.mjs",
+    "dev": "vite",
+    "prebuild": "node scripts/copy-ort.mjs",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "typecheck": "tsc -b"
+  },
+  "dependencies": {
+    "@fontsource/atkinson-hyperlegible": "^5.0.0",
+    "@huggingface/transformers": "3.0.2",
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "20.16.5",
+    "@types/react": "18.3.11",
+    "@types/react-dom": "18.3.1",
+    "@vitejs/plugin-react": "4.3.2",
+    "typescript": "5.6.3",
+    "vite": "5.4.9",
+    "vitest": "2.1.3"
+  }
+}

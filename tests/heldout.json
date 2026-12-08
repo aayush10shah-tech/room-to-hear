@@ -1,0 +1,22 @@
+[
+ {"id": "heldout-coach", "title": "Practice change", "kind": "Coach's message", "voice": "am_adam", "speed": 1.2,
+  "sentences": [
+   "Hey team, quick update about practice this week.",
+   "Tuesday is moved inside to the small gym, because the field is being repainted.",
+   "Wednesday is cancelled, so use that day to rest.",
+   "On Thursday we start at six fifteen sharp, not six thirty.",
+   "Bring your white jersey and your blue jersey, since we will split into teams.",
+   "If you still owe the twenty dollar uniform fee, please give it to Coach Ramirez by Friday.",
+   "Parents can pick up at eight from the north lot.",
+   "See you Tuesday."]},
+ {"id": "heldout-museum", "title": "Museum audio guide", "kind": "Audio guide", "voice": "bf_isabella", "speed": 1.18,
+  "sentences": [
+   "Welcome to gallery three, where the ship models are kept.",
+   "The large model in the center took two builders almost four years to finish.",
+   "Look closely at the sails, which are made from real linen.",
+   "On your left, you will see a sailor's sea chest from around eighteen forty.",
+   "Its lid is painted with a map of the harbor, drawn from memory.",
+   "When you are ready, walk through the arch on your right to reach gallery four.",
+   "Please do not touch the models, because the wood is very old.",
+   "Enjoy the rest of your visit."]}
+]

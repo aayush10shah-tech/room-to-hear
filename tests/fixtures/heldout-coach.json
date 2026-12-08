@@ -1,0 +1,44 @@
+{
+ "id": "heldout-coach",
+ "duration": 25.326,
+ "sentences": [
+  "Hey team, quick update about practice this week.",
+  "Tuesday is moved inside to the small gym, because the field is being repainted.",
+  "Wednesday is cancelled, so use that day to rest.",
+  "On Thursday we start at six fifteen sharp, not six thirty.",
+  "Bring your white jersey and your blue jersey, since we will split into teams.",
+  "If you still owe the twenty dollar uniform fee, please give it to Coach Ramirez by Friday.",
+  "Parents can pick up at eight from the north lot.",
+  "See you Tuesday."
+ ],
+ "gaps": [
+  {
+   "start": 2.518,
+   "end": 2.882
+  },
+  {
+   "start": 6.891,
+   "end": 7.318
+  },
+  {
+   "start": 9.68,
+   "end": 10.078
+  },
+  {
+   "start": 12.94,
+   "end": 13.211
+  },
+  {
+   "start": 16.503,
+   "end": 16.792
+  },
+  {
+   "start": 21.335,
+   "end": 21.756
+  },
+  {
+   "start": 23.73,
+   "end": 23.951
+  }
+ ]
+}

@@ -1,0 +1,8 @@
+node_modules
+dist
+public/models
+public/ort
+*.tsbuildinfo
+submission/build/node_modules
+submission/build/work
+.claude

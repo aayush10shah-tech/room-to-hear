@@ -1,0 +1,33 @@
+[
+ {"id": "bus", "title": "Bus changes", "kind": "School announcement", "voice": "am_michael", "speed": 1.15,
+  "sentences": [
+   "Good morning, Westbrook students.",
+   "Please listen carefully, because there are three changes to the buses this afternoon.",
+   "Bus fourteen will leave from the gym doors, not the front circle.",
+   "It will also skip the stop at Maple and Fifth, so riders for that stop should take bus nine instead.",
+   "Bus nine leaves at three ten, five minutes earlier than usual.",
+   "If you have a club meeting after school, the late bus still leaves at four forty-five from the front circle.",
+   "Questions go to Ms. Ortega in the main office before the end of lunch.",
+   "Thank you, and have a great day."]},
+ {"id": "homework", "title": "Plant lab homework", "kind": "Teacher instructions", "voice": "af_heart", "speed": 1.15,
+  "sentences": [
+   "For tonight's homework, you will finish the plant lab write-up.",
+   "First, copy your growth measurements from day one through day seven into the table on page two.",
+   "Next, make a line graph with days on the bottom and height in centimeters on the side.",
+   "Label both axes, and give the graph a title.",
+   "Then answer questions four, five, and seven, but skip question six, because we did not get to that part.",
+   "Write at least two sentences for each answer.",
+   "Finally, upload a photo of your graph to the class page by eight o'clock tomorrow morning.",
+   "If your plant died, use the class average from the board instead."]},
+ {"id": "voicemail", "title": "Library voicemail", "kind": "Voicemail", "voice": "bf_emma", "speed": 1.12,
+  "sentences": [
+   "Hi, this message is for Jordan.",
+   "This is Priya calling from the Riverside Public Library about the weekend volunteer position.",
+   "We'd love to have you come in for a short interview.",
+   "Could you come in this Thursday at four thirty?",
+   "If that time doesn't work, Friday at five is also open.",
+   "Please bring a photo ID and the signed permission form from your parent or guardian.",
+   "Call me back at five five five, two one zero, eight four four seven.",
+   "Again, that's five five five, two one zero, eight four four seven.",
+   "Thanks so much, and talk soon."]}
+]

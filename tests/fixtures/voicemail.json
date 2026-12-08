@@ -1,0 +1,49 @@
+{
+ "id": "voicemail",
+ "duration": 30.371,
+ "sentences": [
+  "Hi, this message is for Jordan.",
+  "This is Priya calling from the Riverside Public Library about the weekend volunteer position.",
+  "We'd love to have you come in for a short interview.",
+  "Could you come in this Thursday at four thirty?",
+  "If that time doesn't work, Friday at five is also open.",
+  "Please bring a photo ID and the signed permission form from your parent or guardian.",
+  "Call me back at five five five, two one zero, eight four four seven.",
+  "Again, that's five five five, two one zero, eight four four seven.",
+  "Thanks so much, and talk soon."
+ ],
+ "gaps": [
+  {
+   "start": 2.178,
+   "end": 2.424
+  },
+  {
+   "start": 7.237,
+   "end": 7.682
+  },
+  {
+   "start": 9.908,
+   "end": 10.341
+  },
+  {
+   "start": 12.32,
+   "end": 12.715
+  },
+  {
+   "start": 15.609,
+   "end": 15.942
+  },
+  {
+   "start": 20.122,
+   "end": 20.571
+  },
+  {
+   "start": 24.159,
+   "end": 24.497
+  },
+  {
+   "start": 27.935,
+   "end": 28.3
+  }
+ ]
+}

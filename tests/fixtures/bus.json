@@ -1,0 +1,44 @@
+{
+ "id": "bus",
+ "duration": 34.559,
+ "sentences": [
+  "Good morning, Westbrook students.",
+  "Please listen carefully, because there are three changes to the buses this afternoon.",
+  "Bus fourteen will leave from the gym doors, not the front circle.",
+  "It will also skip the stop at Maple and Fifth, so riders for that stop should take bus nine instead.",
+  "Bus nine leaves at three ten, five minutes earlier than usual.",
+  "If you have a club meeting after school, the late bus still leaves at four forty-five from the front circle.",
+  "Questions go to Ms. Ortega in the main office before the end of lunch.",
+  "Thank you, and have a great day."
+ ],
+ "gaps": [
+  {
+   "start": 2.063,
+   "end": 2.427
+  },
+  {
+   "start": 7.226,
+   "end": 7.652
+  },
+  {
+   "start": 11.2,
+   "end": 11.599
+  },
+  {
+   "start": 17.449,
+   "end": 17.721
+  },
+  {
+   "start": 21.438,
+   "end": 21.727
+  },
+  {
+   "start": 27.421,
+   "end": 27.842
+  },
+  {
+   "start": 32.286,
+   "end": 32.507
+  }
+ ]
+}
