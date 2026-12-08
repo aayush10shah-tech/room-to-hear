@@ -1,0 +1,15 @@
+[
+ {"scene": "fast", "pre": 0.4, "clip": {"id": "fast", "dur": 17.6}, "lines": [["Did you catch all three bus changes?", 0.5], ["For a lot of people, the next sentence arrives before the last one has landed.", 0.6]]},
+ {"scene": "who", "pre": 0.1, "lines": [["That includes people with auditory processing disorder, aphasia, ADHD or autism, people recovering from a brain injury, and anyone still learning English.", 0.7]]},
+ {"scene": "fix", "pre": 0.2, "lines": [["Slowing the voice down helps a little.", 0.3], ["But the sentences still run into each other.", 0.4], ["What helps more is room: a pause after every sentence.", 0.8]]},
+ {"scene": "title", "pre": 0.3, "lines": [["This is Room to Hear.", 1.0]]},
+ {"scene": "open", "pre": 0.1, "lines": [["Open any recording, like a lecture, a voicemail or a video, or try an example.", 0.3], ["A small speech model, running right in your browser, finds where each sentence ends.", 0.4], ["Here is that announcement again, with room.", 0.5]]},
+ {"scene": "paced", "pre": 0.0, "clip": {"id": "paced", "dur": 17.3}, "post": 0.5, "lines": []},
+ {"scene": "step", "pre": 0.1, "lines": [["Or tell it to wait. It plays one sentence, then stops until you press Next.", 0.3], ["Repeat and Back are one key away.", 0.7]]},
+ {"scene": "how", "pre": 0.2, "lines": [["Here is the trick.", 0.2], ["Whisper says roughly where a sentence ends.", 0.3], ["Then the app measures where the speaker actually went quiet, and moves every cut into that silence.", 0.3], ["So no word gets clipped.", 0.8]]},
+ {"scene": "proof", "pre": 0.2, "lines": [["On five test clips with known sentence breaks, two of them held back until the very end, it found all thirty-six.", 0.3], ["Every cut landed in silence.", 0.3], ["These are synthetic voices, so real recordings will be harder.", 0.8]]},
+ {"scene": "access", "pre": 0.2, "lines": [["The app itself is made for the same people.", 0.2], ["Everything works from the keyboard. Screen readers hear what changed, without talking over the recording.", 0.3], ["And there is large text, wide spacing and high contrast.", 0.7]]},
+ {"scene": "export", "pre": 0.1, "lines": [["Teachers can download a copy with the pauses built in, and send it to any student.", 0.7]]},
+ {"scene": "privacy", "pre": 0.1, "lines": [["It is free, it works offline, and your recording never leaves your device.", 0.8]]},
+ {"scene": "close", "pre": 0.2, "lines": [["Room to Hear.", 0.5], ["Because understanding takes a moment.", 2.2]]}
+]

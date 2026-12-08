@@ -1,0 +1,142 @@
+{
+ "url": "https://aayush10shah-tech.github.io/room-to-hear/#eval",
+ "when": "2026-12-08T10:38:10.562Z",
+ "browser": "Microsoft Edge",
+ "summary": {
+  "all": {
+   "clips": 5,
+   "trueSentenceEnds": 36,
+   "found": 36,
+   "extraBreaks": 3,
+   "cuts": 39,
+   "cutsInSilence": 39
+  },
+  "tuning": {
+   "clips": 3,
+   "trueSentenceEnds": 22,
+   "found": 22,
+   "extraBreaks": 3,
+   "cuts": 25,
+   "cutsInSilence": 25
+  },
+  "heldOut": {
+   "clips": 2,
+   "trueSentenceEnds": 14,
+   "found": 14,
+   "extraBreaks": 0,
+   "cuts": 14,
+   "cutsInSilence": 14
+  }
+ },
+ "rows": [
+  {
+   "set": "tuning",
+   "id": "bus",
+   "trueSentenceEnds": 7,
+   "found": 7,
+   "cuts": 10,
+   "extraBreaks": 3,
+   "cutsInSilence": 10,
+   "transcribeSec": 9.6,
+   "durationSec": 34.6,
+   "segments": [
+    "Good morning, Westbrook students.",
+    "Please listen carefully.",
+    "Because there are three changes to the buses this afternoon.",
+    "Bus 14 will leave from the gym doors, not the front circle.",
+    "It will also skip the stop at Maple and Fifth.",
+    "So riders for that stop should take bus 9 instead.",
+    "Bus 9 leaves at 3.10.",
+    "Five minutes earlier than usual.",
+    "If you have a club meeting after school, the late bus still leaves at 4.45 from the front circle.",
+    "Questions go to MS, or digga in the main office before the end of lunch.",
+    "Thank you and have a great day."
+   ]
+  },
+  {
+   "set": "tuning",
+   "id": "homework",
+   "trueSentenceEnds": 7,
+   "found": 7,
+   "cuts": 7,
+   "extraBreaks": 0,
+   "cutsInSilence": 7,
+   "transcribeSec": 5.5,
+   "durationSec": 32.9,
+   "segments": [
+    "For tonight's homework, you will finish the plant lab write-up.",
+    "First, copy your growth measurements from day one through day seven into the table on page two.",
+    "Next, make a line graph with days on the bottom and height in centimeters on the side.",
+    "Label both axes and give the graph a title.",
+    "Then answer questions four, five, and seven, but skip question six, because we did not get to that part.",
+    "Ride at least two sentences for each answer.",
+    "Finally, upload a photo of your graph to the class page by eight o'clock tomorrow morning.",
+    "If your plant died, use the class average from the board instead."
+   ]
+  },
+  {
+   "set": "tuning",
+   "id": "voicemail",
+   "trueSentenceEnds": 8,
+   "found": 8,
+   "cuts": 8,
+   "extraBreaks": 0,
+   "cutsInSilence": 8,
+   "transcribeSec": 4.6,
+   "durationSec": 30.4,
+   "segments": [
+    "Hi, this message is for Jordan.",
+    "This is Priya calling from the Riverside Public Library about the weekend volunteer position.",
+    "We'd love to have you come in for a short interview.",
+    "Could you come in this Thursday at 430?",
+    "If that time doesn't work, Friday at 5 is also open.",
+    "Please bring a photo ID and the signed permission form from your parent or guardian.",
+    "Call me back at 555-210-8447.",
+    "Again, that's 555-210-8447.",
+    "Thanks so much and talk soon."
+   ]
+  },
+  {
+   "set": "held-out",
+   "id": "heldout-coach",
+   "trueSentenceEnds": 7,
+   "found": 7,
+   "cuts": 7,
+   "extraBreaks": 0,
+   "cutsInSilence": 7,
+   "transcribeSec": 3.1,
+   "durationSec": 25.3,
+   "segments": [
+    "Hey team, quick update about practice this week.",
+    "Tuesday is moved inside to the small gym, because the field is being repainted.",
+    "Wednesday is cancelled, so use that day to rest.",
+    "On Thursday we start at 6.15 sharp, not 6.30.",
+    "Bring your white jersey and your blue jersey, since we will split into teams.",
+    "If you still owe the $20 uniform fee, please give it to coach Ramirez by Friday.",
+    "Parents can pick up at 8 from the North Lot.",
+    "See you Tuesday!"
+   ]
+  },
+  {
+   "set": "held-out",
+   "id": "heldout-museum",
+   "trueSentenceEnds": 7,
+   "found": 7,
+   "cuts": 7,
+   "extraBreaks": 0,
+   "cutsInSilence": 7,
+   "transcribeSec": 3.3,
+   "durationSec": 26.2,
+   "segments": [
+    "Welcome to Gallery 3, where the ship models are kept.",
+    "The large model in the centre took two builders almost four years to finish.",
+    "Look closely at the sails, which are made from real linen.",
+    "On your left, you will see a sailor's sea chest from around 1840.",
+    "Its lid is painted with a map of the harbour drawn from memory.",
+    "When you are ready, walk through the arch on your right to reach Gallery 4.",
+    "Please do not touch the models because the wood is very old.",
+    "Enjoy the rest of your visit."
+   ]
+  }
+ ]
+}
