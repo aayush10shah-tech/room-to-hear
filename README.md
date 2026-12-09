@@ -56,7 +56,7 @@ The app is for people who find listening hard, so it has to be easy to use with 
 - Opening a local file sends **no request off the site and no request with a body**.
 - The app works **offline** after the first visit.
 
-A manual screen-reader pass with NVDA is listed in `submission/QA_PREP.md`. [Edit this line once you have run it.]
+A manual screen-reader pass with NVDA is listed in `submission/QA_PREP.md`. It has not been run yet, so screen-reader behaviour is designed and checked automatically but not yet confirmed by hand.
 
 ## Run it
 
@@ -77,7 +77,7 @@ TypeScript, React, Vite, the Web Audio API, transformers.js 3 (ONNX Runtime Web)
 
 The idea for Room to Hear and its code came from **Claude Code**, an AI coding assistant made by Anthropic, working for Aayush Shah, a student. That covers the research on prior work, the design, the app, the tests, the deck and the video. The in-browser Whisper setup is adapted from an earlier project of Aayush's that was also written by Claude Code. That setup covers the model worker, the fix for Whisper dropping the end of a recording (`src/ai/tail.ts`), the security policy and the offline service worker. Everything else was written new for this project. All sample recordings are fictional and synthetic. No real person's voice or data is used.
 
-[Write a line or two here, in your own words, on what you did: what you tested, decided or changed.]
+In Aayush's words: this project was made by Aayush Shah with the assistance of Claude Code. Claude was used to write code and test features.
 
 Room to Hear is a listening aid, not a medical device or a therapy.
 
